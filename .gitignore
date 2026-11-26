@@ -1,0 +1,32 @@
+backend/.venv/
+backend/data/*.sqlite*
+__pycache__/
+frontend/node_modules/
+frontend/.nuxt/
+frontend/.output/
+frontend/dist/
+.env
+.ors/
+.DS_Store
+.vscode/
+
+# indoor/（室內導航）
+indoor/indoor-nav/node_modules/
+indoor/indoor-nav/dist/
+indoor/indoor-nav/dist-survey/
+indoor/mapdata/build/lowo/
+indoor/mapdata/history/
+backend/.pytest_cache/
+indoor/mapdata/survey/raw/*
+!indoor/mapdata/survey/raw/synthetic-*.json
+indoor/mapdata/survey/eval/
+indoor/mapdata/build/*
+!indoor/mapdata/build/positioning-synthetic/
+indoor/mapdata/survey/exclude_walks.txt
+
+# 設計稿／交接參考資料（不納入版控）
+uiux_disable_v1/
+室外uiux-v1/
+uiux_edit/
+uiux_edit_v2/
+uiux_edit_v3/
