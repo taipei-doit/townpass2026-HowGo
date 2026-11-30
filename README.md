@@ -130,7 +130,13 @@
 
 #### 實際導航操作影片
 
-<!-- TODO：放上實際導航操作影片 -->
+##### 系統操作展示
+
+https://github.com/user-attachments/assets/b6ad907d-5bcc-4a04-aa7f-16ca539002c1
+
+##### 現場展示
+
+https://github.com/user-attachments/assets/0275e47d-fbb7-4ba7-a0f0-919ece28094b
 
 ## 2. 系統架構 / System Architecture
 
